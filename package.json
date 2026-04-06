@@ -2,6 +2,13 @@
   "name": "mapend-default-ui",
   "version": "0.0.1",
   "description": "mapend UI Default Implementation",
+  "dependencies": {
+    "react-native-toast-message": "^2.3.3"
+  },
+  "peerDependencies": {
+    "mapend-ui": "workspace:*",
+    "mmcore-ui": "workspace:*"
+  },
   "license": "Apache-2.0",
   "main": "src/index.ts",
   "module": "src/index.ts",
